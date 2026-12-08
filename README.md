@@ -20,6 +20,9 @@ We've completely overhauled the package with powerful new features:
 - **Full TypeScript Support**: Full type definitions and a new named export `redocExpressMiddleware` for better ESM compatibility.
 - **Improved Stability**: Locked ReDoc version to prevent unexpected breaking changes.
 
+**v3.3.0** ships ReDoc **3.3.0**.
+Minor and patch changes in ReDoc (see [redoc@3.3.0](https://github.com/Redocly/redoc/releases/tag/redoc%403.3.0) and [redoc@3.2.0(https://github.com/Redocly/redoc/releases/tag/redoc%403.2.0)]) for details.
+
 **v3.1.0** ships ReDoc **3.1.0**. ReDoc 3 loads as an ES module and initializes through an imported `init` function. See the [ReDoc migration guide](https://redocly.com/docs/redoc/config-migration) when upgrading existing `redocOptions` for removed and renamed configuration options.
 The inline module script carries the configured `nonce`; this authorizes that script, not every operation performed by ReDoc (see [Content Security Policy](#content-security-policy)). The package also hardens the escaping of `specUrl` and `redocOptions`, and exposes `./package.json` in the exports map. Full changelog in [Releases](https://github.com/Moltivie/redoc-express-maintained/releases).
 
